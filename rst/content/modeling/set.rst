@@ -321,7 +321,7 @@ Set operation constraints are used in most examples that contain set variables, 
 Element constraints
 ~~~~~~~~~~~~~~~~~~~
 
-:reference:`Element constraints (element()) <namespaceGecode.html#a844feb95b37b987163a550d214d976d7>` generalize array access to set variables. The simplest version of ``element`` for set variables is stated as
+:reference:`Element constraints (element()) <group__TaskModelSetElement.html#ga844feb95b37b987163a550d214d976d7>` generalize array access to set variables. The simplest version of ``element`` for set variables is stated as
 
 .. mpg-code:: snippet:m-set:m:set:element:code:1
    :direct:
@@ -389,7 +389,7 @@ enforces that ``x`` is a subset of :math:`\{1,3,4,5,7,9\}` (the set of elements)
 Set channeling constraints
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-:reference:`Channel constraints (channel()) <namespaceGecode.html#a9a722c5a14e6503556315d4257061c1a>` link arrays of set variables, as well as set variables with integer and Boolean variables.
+:reference:`Channel constraints (channel()) <group__TaskModelSetChannel.html#ga9a722c5a14e6503556315d4257061c1a>` link arrays of set variables, as well as set variables with integer and Boolean variables.
 
 For an two arrays of set variables ``x`` and ``y``,
 
@@ -523,7 +523,7 @@ The constraint is implemented by the propagator introduced in :cite:`Precede` (
 Synchronized execution
 ----------------------
 
-Gecode offers support in :reference:`Synchronized execution (wait()) <namespaceGecode.html#ad614b55b27244916514b394a3478273a>` for executing a function when set variables become assigned.
+Gecode offers support in :reference:`Synchronized execution (wait()) <group__TaskModelSetExec.html#gad614b55b27244916514b394a3478273a>` for executing a function when set variables become assigned.
 
 The code
 
